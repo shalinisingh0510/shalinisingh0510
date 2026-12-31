@@ -34,11 +34,11 @@
 <rect x="788" y="216" width="52" height="0" rx="5" fill="#9281dd" />
 <text x="814" y="205" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">0</text>
 <text x="814" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Nov</text>
-<rect x="862" y="205" width="52" height="11" rx="5" fill="#9281dd" />
-<text x="888" y="194" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">22</text>
+<rect x="862" y="204" width="52" height="12" rx="5" fill="#9281dd" />
+<text x="888" y="193" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">23</text>
 <text x="888" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Dec</text>
 <rect x="38" y="264" width="884" height="1" rx="0" fill="#493c6a" />
-<text x="38" y="314" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="0">690 contributions</text>
+<text x="38" y="314" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="0">691 contributions</text>
 <text x="462" y="314" fill="#ffad9d" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">72 active days</text>
 <text x="922" y="314" fill="#c6baff" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-weight="400" letter-spacing="0">Monthly activity</text>
 </g></svg>
