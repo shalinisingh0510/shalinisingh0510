@@ -19,6 +19,16 @@ I’m building a multilingual chat and learning app for girls and women. One que
 **[Your Adviser ↗](https://your-adviser-ow9p.vercel.app/)**　 `Node.js` `Express` `MongoDB`  
 I built the authentication and career recommendation APIs for an AI career guidance app. [Source](https://github.com/shalinisingh0510/YOUR-ADVISER)
 
+[![CodeProfile · Coding Profile Tracker. A React and Chart.js dashboard for seven platforms, built with Node.js, Express and MongoDB.](assets/tracker.svg)](https://coding-profile-tracker-frontend.vercel.app/)
+
+**[Open CodeProfile ↗](https://coding-profile-tracker-frontend.vercel.app/)**　 · 　[Frontend](https://github.com/shalinisingh0510/codingProfileTracker-frontend)　 · 　[Backend](https://github.com/shalinisingh0510/codingProfileTracker-Backend)
+
+I built CodeProfile to see my practice across LeetCode, GeeksforGeeks, Codeforces, CodeChef, HackerRank, HackerEarth and GitHub in one place.
+
+The [Express API](https://github.com/shalinisingh0510/codingProfileTracker-Backend/blob/main/codeprofile-aggregator/backend/controllers/dashboardController.js) requests connected profiles in parallel and handles failures separately. The [React dashboard](https://github.com/shalinisingh0510/codingProfileTracker-frontend/blob/main/src/pages/Dashboard.jsx) displays each platform’s charts as soon as its data arrives.
+
+### My coding activity
+
 **[Algorithms and data structures ↗](https://github.com/shalinisingh0510/DSA_Learning_And_Practice)**　 `C++` `Java`  
 I practice problem solving on [LeetCode](https://leetcode.com/shalu_codeThrust/) and [GeeksforGeeks](https://www.geeksforgeeks.org/profile/shalucodethrust). I’m also learning system design and cloud deployment with Docker and AWS.
 
