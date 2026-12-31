@@ -1,6 +1,7 @@
 """Refresh the profile's existing SVG artwork using only public data."""
 import calendar
 import json
+import os
 import re
 import time
 import xml.etree.ElementTree as ET
@@ -15,9 +16,12 @@ ET.register_namespace("", "http://www.w3.org/2000/svg")
 
 
 def fetch(url):
+    headers = {"User-Agent": "GitHub-profile-refresh"}
+    if url.startswith("https://api.github.com/") and os.getenv("GH_TOKEN"):
+        headers["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
     for attempt in range(3):
         try:
-            with urlopen(Request(url, headers={"User-Agent": "GitHub-profile-refresh"}), timeout=35) as response:
+            with urlopen(Request(url, headers=headers), timeout=35) as response:
                 return response.read().decode()
         except OSError:
             if attempt == 2:

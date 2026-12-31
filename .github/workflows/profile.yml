@@ -18,6 +18,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Refresh public activity, languages and trophies
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: python3 refresh.py
       - name: Publish successfully refreshed panels
         if: success() || failure()
