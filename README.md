@@ -22,11 +22,11 @@ I built the authentication and career recommendation APIs for an AI career guida
 **[Algorithms and data structures ↗](https://github.com/shalinisingh0510/DSA_Learning_And_Practice)**　 `C++` `Java`  
 I practice problem solving on [LeetCode](https://leetcode.com/shalu_codeThrust/) and [GeeksforGeeks](https://auth.geeksforgeeks.org/user/shalinishaybzz/profile). I’m also learning system design and cloud deployment with Docker and AWS.
 
-[![2026 snapshot · 687 contributions across 72 active days. August was the busiest month with 222 contributions.](assets/year.svg)](https://github.com/shalinisingh0510?tab=overview&from=2026-01-01&to=2026-12-31)
+[![Monthly GitHub contributions and active days over the latest 12 calendar months](assets/year.svg)](https://github.com/shalinisingh0510?tab=overview)
 
-[![Primary languages of public non-fork repositories with a detected language in December 2026. JavaScript 10, Python 3, HTML 2, C++ 1, TypeScript 1.](assets/languages.svg)](https://github.com/shalinisingh0510?tab=repositories)
+[![Primary languages across public, non-fork repositories](assets/languages.svg)](https://github.com/shalinisingh0510?tab=repositories)
 
-[![GitHub Profile Trophy ranks on December 31, 2026. Languages S, commits AAA, pull requests AA, issues AA, repositories AA, followers C.](assets/trophies.svg)](https://github.com/shalinisingh0510?tab=achievements)
+[![GitHub Profile Trophy ranks, stars and reviews](assets/trophies.svg)](https://github.com/shalinisingh0510?tab=achievements)
 
 [![Sakhi AI backend stars](https://img.shields.io/github/stars/shalinisingh0510/Sakhi-AI-BACKEND-?style=flat-square&label=Sakhi%20AI%20API&labelColor=101827&color=ffab91)](https://github.com/shalinisingh0510/Sakhi-AI-BACKEND-/stargazers)
 [![Sakhi AI frontend stars](https://img.shields.io/github/stars/shalinisingh0510/Sakhi-AI-frontend?style=flat-square&label=Sakhi%20AI%20Web&labelColor=101827&color=8da9e0)](https://github.com/shalinisingh0510/Sakhi-AI-frontend/stargazers)

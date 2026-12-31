@@ -1,0 +1,31 @@
+name: Refresh profile graphics
+on:
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [refresh.py, .github/workflows/profile.yml]
+
+permissions:
+  contents: write
+
+concurrency: profile-graphics
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh public activity, languages and trophies
+        run: python3 refresh.py
+      - name: Publish successfully refreshed panels
+        if: success() || failure()
+        run: |
+          git add assets/year.svg assets/languages.svg assets/trophies.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh profile graphics'
+            git push origin HEAD:main
+          fi
