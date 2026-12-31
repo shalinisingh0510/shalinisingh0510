@@ -1,6 +1,7 @@
 """Refresh the profile's existing SVG artwork using only public data."""
 import calendar
 import json
+import math
 import os
 import re
 import time
@@ -15,13 +16,17 @@ TODAY = datetime.now(timezone.utc).date()
 ET.register_namespace("", "http://www.w3.org/2000/svg")
 
 
-def fetch(url):
+def fetch(url, payload=None):
     headers = {"User-Agent": "GitHub-profile-refresh"}
+    body = None
+    if payload is not None:
+        headers.update({"Content-Type": "application/json", "Referer": "https://leetcode.com/u/shalu_codeThrust/"})
+        body = json.dumps(payload).encode()
     if url.startswith("https://api.github.com/") and os.getenv("GH_TOKEN"):
         headers["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
     for attempt in range(3):
         try:
-            with urlopen(Request(url, headers=headers), timeout=35) as response:
+            with urlopen(Request(url, data=body, headers=headers), timeout=35) as response:
                 return response.read().decode()
         except OSError:
             if attempt == 2:
@@ -106,18 +111,71 @@ def trophies(panel):
         if not re.fullmatch(r"[A-Z?]{1,5}", rank):
             raise ValueError("Unexpected trophy rank")
         scores[fields[-3]] = (rank, int(fields[-1][:-2].replace(",", "")))
-    for i, key in enumerate(["MultiLanguage", "Commits", "PullRequest", "Issues", "Repositories", "Followers"]):
-        medal, title, value = panel[3 + i * 3:6 + i * 3]
+    fields = {node.get("id"): node for node in panel.iter() if node.get("id")}
+    for key in ("MultiLanguage", "Commits", "PullRequest", "Issues", "Repositories", "Followers", "Stars", "Reviews"):
         rank, points = scores[key]
-        medal.find("{*}text").text = rank
-        value.text = str(points)
-    panel[2].text = f"{TODAY:%d %b %Y}".upper()
-    panel[-1].text = f"Stars received   {scores['Stars'][1]}     ·     Reviews   {scores['Reviews'][1]}"
+        fields[key + "-rank"].text = rank if rank != "?" else "–"
+        fields[key].text = f"{points:,}"
+    fields["date"].text = f"{TODAY:%d %b %Y}".upper()
+
+
+def leetcode(panel):
+    query = """
+        query Profile($username: String!) {
+          matchedUser(username: $username) {
+            submitStatsGlobal { acSubmissionNum { difficulty count } }
+            userCalendar { streak submissionCalendar }
+          }
+          userContestRanking(username: $username) { rating attendedContestsCount }
+        }
+    """
+    response = json.loads(fetch("https://leetcode.com/graphql/", {
+        "query": query, "variables": {"username": "shalu_codeThrust"}
+    }))
+    if response.get("errors"):
+        raise ValueError("Incomplete LeetCode response")
+    data = response["data"]
+    user = data["matchedUser"]
+    counts = {row["difficulty"]: row["count"] for row in user["submitStatsGlobal"]["acSubmissionNum"]}
+    total = counts["All"]
+    difficulties = ("Easy", "Medium", "Hard")
+    if total != sum(counts[level] for level in difficulties):
+        raise ValueError("Inconsistent LeetCode counts")
+
+    fields = {node.get("id"): node for node in panel.iter() if node.get("id")}
+    fields["date"].text = f"{TODAY:%d %b %Y}".upper()
+    fields["total"].text = f"{total:,}"
+    circumference = 2 * math.pi * 87
+    offset = 0
+    for level in difficulties:
+        count = counts[level]
+        share = count / max(total, 1)
+        fields[level].text = f"{count:,}"
+        fields["bar-" + level].set("width", f"{562 * share:.2f}")
+        length = circumference * share
+        ring = fields["ring-" + level]
+        ring.set("stroke-dasharray", f"{max(length * .95, length - 4):.2f} {circumference:.2f}")
+        ring.set("stroke-dashoffset", f"{-offset:.2f}")
+        offset += length
+
+    # Count consecutive submission days, allowing today to be unfinished.
+    calendar_data = user["userCalendar"]
+    submissions = json.loads(calendar_data["submissionCalendar"])
+    days = {datetime.fromtimestamp(int(ts), timezone.utc).date() for ts, n in submissions.items() if n}
+    day = TODAY if TODAY in days else TODAY - timedelta(days=1)
+    current = 0
+    while day in days:
+        current += 1
+        day -= timedelta(days=1)
+    for key, value in (("current", current), ("best", calendar_data["streak"])):
+        fields[key].text = f"{value} day" if value == 1 else f"{value} days"
+    contest = data["userContestRanking"]
+    fields["rating"].text = f"{contest['rating']:,.0f}" if contest else "Unrated"
 
 
 if __name__ == "__main__":
     failed = []
-    for name, update in [("year", activity), ("languages", languages), ("trophies", trophies)]:
+    for name, update in [("year", activity), ("languages", languages), ("trophies", trophies), ("leetcode", leetcode)]:
         path = Path(f"assets/{name}.svg")
         tree = ET.parse(path)
         try:

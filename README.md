@@ -22,6 +22,8 @@ I built the authentication and career recommendation APIs for an AI career guida
 **[Algorithms and data structures ↗](https://github.com/shalinisingh0510/DSA_Learning_And_Practice)**　 `C++` `Java`  
 I practice problem solving on [LeetCode](https://leetcode.com/shalu_codeThrust/) and [GeeksforGeeks](https://auth.geeksforgeeks.org/user/shalinishaybzz/profile). I’m also learning system design and cloud deployment with Docker and AWS.
 
+[![LeetCode problems solved by difficulty, current and best submission streaks, and contest rating](assets/leetcode.svg)](https://leetcode.com/u/shalu_codeThrust/)
+
 [![Monthly GitHub contributions and active days over the latest 12 calendar months](assets/year.svg)](https://github.com/shalinisingh0510?tab=overview)
 
 [![Primary languages across public, non-fork repositories](assets/languages.svg)](https://github.com/shalinisingh0510?tab=repositories)
@@ -34,20 +36,6 @@ I practice problem solving on [LeetCode](https://leetcode.com/shalu_codeThrust/)
 
 [Saved stars](https://github.com/shalinisingh0510?tab=stars) · [GitHub achievements](https://github.com/shalinisingh0510?tab=achievements)
 
-<details>
-<summary><b>Live activity and full trophy collection</b></summary>
-
 [![Recent GitHub contributions, shown as an area chart](https://github-readme-activity-graph.vercel.app/graph?username=shalinisingh0510&bg_color=18142f&color=fff1e1&line=c6baff&point=ffab91&area=true&area_color=614466&hide_border=true&hide_title=true&radius=16)](https://github.com/shalinisingh0510?tab=overview)
 
-[![GitHub profile trophy collection](https://github-profile-trophy.screw-hand.vercel.app/?username=shalinisingh0510&theme=onedark&no-frame=true&column=4&margin-w=8&margin-h=8)](https://github.com/shalinisingh0510?tab=achievements)
-
-</details>
-
-<details>
-<summary>Contribution animation and LeetCode stats</summary>
-
 ![Animated contribution calendar](https://raw.githubusercontent.com/shalinisingh0510/shalinisingh0510/output/github-contribution-grid-snake-dark.svg)
-
-[![LeetCode problem-solving and contest stats](https://leetcard.jacoblin.cool/shalu_codeThrust?theme=dark&font=Baloo&ext=contest)](https://leetcode.com/shalu_codeThrust/)
-
-</details>
