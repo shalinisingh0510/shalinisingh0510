@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="462" viewBox="0 0 900 462" role="img" aria-labelledby="title desc">
+  <title id="title">Shalini Kumari · Backend engineering</title>
+  <desc id="desc">Building Sakhi AI, a multilingual health education app. A Next.js client connects to a FastAPI streaming API backed by PostgreSQL and Redis.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0H24" fill="none" stroke="#273247" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="panel" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#182842"/><stop offset="1" stop-color="#121c30"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="462" rx="24" fill="#101827"/>
+  <rect x="1" y="1" width="898" height="460" rx="23" fill="none" stroke="#344258"/>
+  <path d="M40 78H860M40 380H860" stroke="#344258"/>
+  <circle cx="48" cy="43" r="6" fill="#ffab91"/>
+  <text x="66" y="49" font-family="monospace" font-size="17" letter-spacing="2" fill="#f4e9dc">ENGINEERING PORTFOLIO</text>
+  <text x="860" y="49" text-anchor="end" font-family="monospace" font-size="17" fill="#bfccdf">BACKEND / AI APPLICATIONS</text>
+  <g font-family="Georgia, DejaVu Serif, serif" fill="#fff1e1" font-size="80" letter-spacing="-4">
+    <text x="40" y="176">Shalini</text>
+    <text x="40" y="256">Kumari</text>
+  </g>
+  <path d="M43 281H100" stroke="#ffab91" stroke-width="3"/>
+  <text x="43" y="322" font-family="sans-serif" font-size="23" fill="#dbe4f3">APIs, data systems</text>
+  <text x="43" y="351" font-family="sans-serif" font-size="23" fill="#dbe4f3">and conversational AI.</text>
+  <rect x="421" y="101" width="439" height="255" rx="16" fill="url(#panel)" stroke="#455671"/>
+  <rect x="422" y="102" width="437" height="253" rx="15" fill="url(#grid)"/>
+  <g font-family="monospace" font-size="16">
+    <text x="448" y="133" fill="#ffab91" letter-spacing="1.6">CURRENT BUILD</text>
+    <text x="831" y="133" text-anchor="end" fill="#dbe4f3">SYSTEM MAP</text>
+  </g>
+  <text x="448" y="183" font-family="Georgia, DejaVu Serif, serif" font-size="43" fill="#fff1e1">Sakhi AI</text>
+  <text x="448" y="213" font-family="sans-serif" font-size="18" fill="#dbe4f3">Multilingual health education</text>
+  <g stroke="#8da9e0" stroke-width="2" fill="none">
+    <path d="M558 269H580m-6-5 6 5-6 5M697 269H709V255H723M709 269V304H723"/>
+  </g>
+  <g fill="#17243b" stroke="#6b85b6">
+    <rect x="448" y="245" width="110" height="48" rx="8"/>
+    <rect x="582" y="245" width="115" height="48" rx="8"/>
+    <rect x="723" y="237" width="108" height="36" rx="8"/>
+    <rect x="723" y="286" width="108" height="36" rx="8"/>
+  </g>
+  <g font-family="monospace" font-size="17" text-anchor="middle" fill="#f4e9dc">
+    <text x="503" y="275">Next.js</text><text x="639" y="275">FastAPI</text>
+    <text x="777" y="261">PostgreSQL</text><text x="777" y="310">Redis</text>
+    <text x="639" y="323" fill="#bfccdf">SSE chat</text>
+  </g>
+  <text x="42" y="421" font-family="monospace" font-size="17" letter-spacing="1" fill="#ffab91">IN FOCUS</text>
+  <text x="165" y="421" font-family="sans-serif" font-size="20" fill="#e7edf7">API design</text>
+  <circle cx="287" cy="414" r="3" fill="#8da9e0"/>
+  <text x="305" y="421" font-family="sans-serif" font-size="20" fill="#e7edf7">System design</text>
+  <circle cx="458" cy="414" r="3" fill="#8da9e0"/>
+  <text x="477" y="421" font-family="sans-serif" font-size="20" fill="#e7edf7">Cloud &amp; DevOps</text>
+</svg>
