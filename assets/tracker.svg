@@ -43,10 +43,10 @@
 <path d="M693 133L724 116L755 125L786 98L817 107L848 86L879 68" stroke="#ffcf9b" stroke-width="3" fill="none" stroke-linejoin="round"/>
 <path fill="#fff5de" d="M879 56q0 12 12 12q-12 0 -12 12q0 -12 -12 -12q12 0 12 -12"/>
 <rect x="39" y="228" width="882" height="1" rx="0" fill="#614b75"/>
-<text x="39" y="268" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">DASHBOARD</text>
-<text x="39" y="307" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">React · Chart.js</text>
-<text x="343" y="268" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">PARALLEL REQUESTS</text>
-<text x="343" y="307" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">Node.js · Express</text>
-<text x="659" y="268" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">DATA STORAGE</text>
-<text x="659" y="307" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">MongoDB</text>
+<text x="39" y="268" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.8">API AGGREGATION</text>
+<text x="39" y="307" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0">Parallel requests</text>
+<text x="340" y="268" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.8">FAULT ISOLATION</text>
+<text x="340" y="307" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0">Per-source errors</text>
+<text x="640" y="268" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.8">DASHBOARD</text>
+<text x="640" y="307" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0">Progressive loading</text>
 </g></svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 336" width="960" height="336"><defs><clipPath id="frame"><rect width="960" height="336" rx="22"/></clipPath></defs><g clip-path="url(#frame)"><rect width="960" height="336" fill="#18142f"/>
+<linearGradient id="sky" x2="0" y2="1"><stop offset="0%" stop-color="#243052"/><stop offset="100%" stop-color="#1d1937"/></linearGradient>
+<rect x="0" y="0" width="960" height="336" rx="0" fill="url(#sky)"/>
+<path fill="#80d7cf" d="M49 31q0 12 12 12q-12 0 -12 12q0 -12 -12 -12q12 0 12 -12"/>
+<text x="74" y="50" fill="#80d7cf" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">AI CAREER PLANNING</text>
+<text x="37" y="111" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1">Your Adviser</text>
+<text x="40" y="158" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="400" letter-spacing="0">Turn a career goal and an aptitude check</text>
+<text x="40" y="191" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="400" letter-spacing="0">into eight weeks of tasks and resources.</text>
+<circle cx="799" cy="117" r="92" fill="#353661"/><circle cx="799" cy="117" r="73" fill="#494475"/><circle cx="799" cy="117" r="55" fill="#ffb68e"/>
+<path fill="#665590" d="M550 203L638 100L678 140L741 73L809 154L878 94L936 203Z"/>
+<path fill="#433968" d="M550 203L670 132L710 153L827 64L927 203Z"/>
+<path fill="#e0d4f7" d="M779 101L827 64L857 106L826 89L818 97L808 89Z"/>
+<path fill="#292443" d="M550 203L672 164L736 178L802 133L929 203Z"/>
+<path d="M608 192H767Q793 192 793 175Q793 158 767 158H697Q675 158 675 142Q675 126 697 126H770Q789 126 789 109V105L827 76" fill="none" stroke="#ffce82" stroke-width="4" stroke-linecap="round"/>
+<circle cx="608" cy="192" r="7" fill="#fff5de" stroke="#30204b" stroke-width="3"/>
+<circle cx="701" cy="192" r="7" fill="#fff5de" stroke="#30204b" stroke-width="3"/>
+<circle cx="793" cy="175" r="7" fill="#fff5de" stroke="#30204b" stroke-width="3"/>
+<circle cx="733" cy="158" r="7" fill="#fff5de" stroke="#30204b" stroke-width="3"/>
+<circle cx="675" cy="142" r="7" fill="#fff5de" stroke="#30204b" stroke-width="3"/>
+<circle cx="736" cy="126" r="7" fill="#fff5de" stroke="#30204b" stroke-width="3"/>
+<circle cx="789" cy="105" r="7" fill="#fff5de" stroke="#30204b" stroke-width="3"/>
+<circle cx="827" cy="76" r="7" fill="#fff5de" stroke="#30204b" stroke-width="3"/>
+<rect x="825" y="24" width="4" height="49" rx="2" fill="#fff5de"/>
+<path fill="#80d7cf" d="M829 24L872 35L829 47Z"/>
+<path fill="#fff5de" d="M612 58q0 8 8 8q-8 0 -8 8q0 -8 -8 -8q8 0 8 -8"/>
+<path fill="#fff5de" d="M681 37q0 5 5 5q-5 0 -5 5q0 -5 -5 -5q5 0 5 -5"/>
+<path fill="#fff5de" d="M902 72q0 7 7 7q-7 0 -7 7q0 -7 -7 -7q7 0 7 -7"/>
+<path fill="#fff5de" d="M655 78q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4"/>
+<rect x="39" y="228" width="882" height="1" rx="0" fill="#614b75"/>
+<text x="39" y="268" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.8">PERSONALIZATION</text>
+<text x="39" y="307" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0">Aptitude scoring</text>
+<text x="340" y="268" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.8">LLM INTEGRATION</text>
+<text x="340" y="307" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0">Structured JSON</text>
+<text x="640" y="268" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.8">DATA PERSISTENCE</text>
+<text x="640" y="307" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0">Roadmap history</text>
+</g></svg>

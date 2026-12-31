@@ -14,18 +14,23 @@ I’m building a multilingual chat and learning app for girls and women. One que
 - **Streaming** · A Python API sends the answer in chunks over server-sent events so the Next.js client can display it as it arrives. [API](https://github.com/shalinisingh0510/Sakhi-AI-BACKEND-) · [TypeScript frontend](https://github.com/shalinisingh0510/Sakhi-AI-frontend)
 - **Data and testing** · I use SQLAlchemy and Alembic to manage learning data in PostgreSQL, Redis for caching, and pytest to check the retrieval pipeline. [Pipeline tests](https://github.com/shalinisingh0510/Sakhi-AI-BACKEND-/blob/main/tests/test_rag_pipeline.py)
 
-### Elsewhere in my repositories
-
-**[Your Adviser ↗](https://your-adviser-ow9p.vercel.app/)**　 `Node.js` `Express` `MongoDB`  
-I built the authentication and career recommendation APIs for an AI career guidance app. [Source](https://github.com/shalinisingh0510/YOUR-ADVISER)
-
-[![CodeProfile · Coding Profile Tracker. A React and Chart.js dashboard for seven platforms, built with Node.js, Express and MongoDB.](assets/tracker.svg)](https://coding-profile-tracker-frontend.vercel.app/)
+[![Coding Profile Tracker · Seven platforms, parallel API requests, fault isolation and progressive loading.](assets/tracker.svg)](https://coding-profile-tracker-frontend.vercel.app/)
 
 **[Open CodeProfile ↗](https://coding-profile-tracker-frontend.vercel.app/)**　 · 　[Frontend](https://github.com/shalinisingh0510/codingProfileTracker-frontend)　 · 　[Backend](https://github.com/shalinisingh0510/codingProfileTracker-Backend)
 
-I built CodeProfile to see my practice across LeetCode, GeeksforGeeks, Codeforces, CodeChef, HackerRank, HackerEarth and GitHub in one place.
+I built CodeProfile to compare my practice across LeetCode, GeeksforGeeks, Codeforces, CodeChef, HackerRank, HackerEarth and GitHub.
 
-The [Express API](https://github.com/shalinisingh0510/codingProfileTracker-Backend/blob/main/codeprofile-aggregator/backend/controllers/dashboardController.js) requests connected profiles in parallel and handles failures separately. The [React dashboard](https://github.com/shalinisingh0510/codingProfileTracker-frontend/blob/main/src/pages/Dashboard.jsx) displays each platform’s charts as soon as its data arrives.
+The [dashboard API](https://github.com/shalinisingh0510/codingProfileTracker-Backend/blob/main/codeprofile-aggregator/backend/controllers/dashboardController.js) fetches connected profiles in parallel. If one platform fails, the others still return results. The [dashboard](https://github.com/shalinisingh0510/codingProfileTracker-frontend/blob/main/src/pages/Dashboard.jsx) draws each chart as its data arrives.
+
+[![Your Adviser · Personalized eight-week learning plans with aptitude scoring, structured AI output and saved roadmap history.](assets/adviser.svg)](https://your-adviser-ow9p.vercel.app/)
+
+**[Open Your Adviser ↗](https://your-adviser-ow9p.vercel.app/)**　 · 　[Frontend](https://github.com/shalinisingh0510/YOUR-ADVISER/tree/main/frontend)　 · 　[Backend](https://github.com/shalinisingh0510/YOUR-ADVISER/tree/main/backend)
+
+I built Your Adviser to turn a career goal into a weekly study plan that fits the learner’s available time.
+
+- **Personalization** · The [roadmap controller](https://github.com/shalinisingh0510/YOUR-ADVISER/blob/main/backend/src/modules/roadmap/roadmap.controller.js) scores an aptitude check and combines the result with the learner’s interests, study schedule and learning style.
+- **AI integration** · The [generation service](https://github.com/shalinisingh0510/YOUR-ADVISER/blob/main/backend/src/modules/roadmap/roadmap.service.js) requests structured JSON from Groq so the interface can display weekly tasks, time estimates and learning resources.
+- **Progress tracking** · [Authenticated endpoints](https://github.com/shalinisingh0510/YOUR-ADVISER/blob/main/backend/src/modules/roadmap/roadmap.routes.js) save progress and notes in PostgreSQL and retrieve each learner’s roadmap history.
 
 ### My coding activity
 
