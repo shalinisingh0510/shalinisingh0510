@@ -20,9 +20,11 @@ I’m building a multilingual chat and learning app for girls and women. One que
 I built the authentication and career recommendation APIs for an AI career guidance app. [Source](https://github.com/shalinisingh0510/YOUR-ADVISER)
 
 **[Algorithms and data structures ↗](https://github.com/shalinisingh0510/DSA_Learning_And_Practice)**　 `C++` `Java`  
-I practice problem solving on [LeetCode](https://leetcode.com/shalu_codeThrust/) and [GeeksforGeeks](https://auth.geeksforgeeks.org/user/shalinishaybzz/profile). I’m also learning system design and cloud deployment with Docker and AWS.
+I practice problem solving on [LeetCode](https://leetcode.com/shalu_codeThrust/) and [GeeksforGeeks](https://www.geeksforgeeks.org/profile/shalucodethrust). I’m also learning system design and cloud deployment with Docker and AWS.
 
 [![LeetCode problems solved by difficulty, current and best submission streaks, and contest rating](assets/leetcode.svg)](https://leetcode.com/u/shalu_codeThrust/)
+
+[![GeeksforGeeks problems solved by difficulty, coding score, Problem of the Day streak and institute rank](assets/gfg.svg)](https://www.geeksforgeeks.org/profile/shalucodethrust)
 
 [![Monthly GitHub contributions and active days over the latest 12 calendar months](assets/year.svg)](https://github.com/shalinisingh0510?tab=overview)
 

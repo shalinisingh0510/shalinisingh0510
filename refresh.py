@@ -16,12 +16,14 @@ TODAY = datetime.now(timezone.utc).date()
 ET.register_namespace("", "http://www.w3.org/2000/svg")
 
 
-def fetch(url, payload=None):
+def fetch(url, payload=None, referer=None):
     headers = {"User-Agent": "GitHub-profile-refresh"}
     body = None
     if payload is not None:
-        headers.update({"Content-Type": "application/json", "Referer": "https://leetcode.com/u/shalu_codeThrust/"})
+        headers["Content-Type"] = "application/json"
         body = json.dumps(payload).encode()
+    if referer:
+        headers["Referer"] = referer
     if url.startswith("https://api.github.com/") and os.getenv("GH_TOKEN"):
         headers["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
     for attempt in range(3):
@@ -119,28 +121,9 @@ def trophies(panel):
     fields["date"].text = f"{TODAY:%d %b %Y}".upper()
 
 
-def leetcode(panel):
-    query = """
-        query Profile($username: String!) {
-          matchedUser(username: $username) {
-            submitStatsGlobal { acSubmissionNum { difficulty count } }
-            userCalendar { streak submissionCalendar }
-          }
-          userContestRanking(username: $username) { rating attendedContestsCount }
-        }
-    """
-    response = json.loads(fetch("https://leetcode.com/graphql/", {
-        "query": query, "variables": {"username": "shalu_codeThrust"}
-    }))
-    if response.get("errors"):
-        raise ValueError("Incomplete LeetCode response")
-    data = response["data"]
-    user = data["matchedUser"]
-    counts = {row["difficulty"]: row["count"] for row in user["submitStatsGlobal"]["acSubmissionNum"]}
-    total = counts["All"]
-    difficulties = ("Easy", "Medium", "Hard")
+def difficulty_chart(panel, counts, total, difficulties):
     if total != sum(counts[level] for level in difficulties):
-        raise ValueError("Inconsistent LeetCode counts")
+        raise ValueError("Difficulty counts do not match profile total")
 
     fields = {node.get("id"): node for node in panel.iter() if node.get("id")}
     fields["date"].text = f"{TODAY:%d %b %Y}".upper()
@@ -157,6 +140,57 @@ def leetcode(panel):
         ring.set("stroke-dasharray", f"{max(length * .95, length - 4):.2f} {circumference:.2f}")
         ring.set("stroke-dashoffset", f"{-offset:.2f}")
         offset += length
+
+    return fields
+
+
+def geeksforgeeks(panel):
+    handle = "shalucodethrust"
+    profile = f"https://www.geeksforgeeks.org/profile/{handle}"
+    # The profile embeds its public stats in JSON inside a script string.
+    page = fetch(profile).replace(chr(92) + '"', '"')
+
+    def number(key):
+        match = re.search(rf'"{key}"\s*:\s*(\d+)', page)
+        if not match:
+            raise ValueError(f"Missing GeeksforGeeks field: {key}")
+        return int(match[1])
+
+    response = json.loads(fetch(
+        "https://practiceapi.geeksforgeeks.org/api/v1/user/problems/submissions/",
+        {"handle": handle, "requestType": "", "year": "", "month": ""},
+        referer=profile,
+    ))
+    if response.get("status") != "success":
+        raise ValueError("GeeksforGeeks submissions unavailable")
+    levels = ("School", "Basic", "Easy", "Medium", "Hard")
+    counts = {level: len(response["result"].get(level, {})) for level in levels}
+    fields = difficulty_chart(panel, counts, number("total_problems_solved"), levels)
+    fields["score"].text = f"{number('score'):,}"
+    streak = number("pod_solved_current_streak")
+    fields["streak"].text = "1 day" if streak == 1 else f"{streak} days"
+    fields["rank"].text = f"#{number('institute_rank'):,}"
+
+
+def leetcode(panel):
+    query = """
+        query Profile($username: String!) {
+          matchedUser(username: $username) {
+            submitStatsGlobal { acSubmissionNum { difficulty count } }
+            userCalendar { streak submissionCalendar }
+          }
+          userContestRanking(username: $username) { rating attendedContestsCount }
+        }
+    """
+    response = json.loads(fetch("https://leetcode.com/graphql/", {
+        "query": query, "variables": {"username": "shalu_codeThrust"}
+    }, referer="https://leetcode.com/u/shalu_codeThrust/"))
+    if response.get("errors"):
+        raise ValueError("Incomplete LeetCode response")
+    data = response["data"]
+    user = data["matchedUser"]
+    counts = {row["difficulty"]: row["count"] for row in user["submitStatsGlobal"]["acSubmissionNum"]}
+    fields = difficulty_chart(panel, counts, counts["All"], ("Easy", "Medium", "Hard"))
 
     # Count consecutive submission days, allowing today to be unfinished.
     calendar_data = user["userCalendar"]
@@ -175,7 +209,7 @@ def leetcode(panel):
 
 if __name__ == "__main__":
     failed = []
-    for name, update in [("year", activity), ("languages", languages), ("trophies", trophies), ("leetcode", leetcode)]:
+    for name, update in [("year", activity), ("languages", languages), ("trophies", trophies), ("leetcode", leetcode), ("gfg", geeksforgeeks)]:
         path = Path(f"assets/{name}.svg")
         tree = ET.parse(path)
         try:

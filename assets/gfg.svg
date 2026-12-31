@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 418" width="960" height="418"><defs><clipPath id="frame"><rect width="960" height="418" rx="22" /></clipPath></defs><g clip-path="url(#frame)"><rect width="960" height="418" fill="#18142f" />
+<linearGradient id="sky" x2="0" y2="1"><stop offset="0%" stop-color="#292043" /><stop offset="100%" stop-color="#18142f" /></linearGradient>
+<rect x="0" y="0" width="960" height="460" rx="0" fill="url(#sky)" />
+<path fill="#ffad9d" d="M44 33q0 13 13 13q-13 0 -13 13q0 -13 -13 -13q13 0 13 -13" />
+<text x="70" y="56" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-1">GeeksforGeeks</text>
+<text id="date" x="922" y="51" fill="#c6baff" text-anchor="end" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">31 DEC 2026</text>
+<circle cx="177" cy="193" r="87" fill="#18142f" stroke="#443860" stroke-width="16" />
+<circle id="ring-School" cx="177" cy="193" r="87" stroke="#9ebcff" fill="none" stroke-width="16" transform="rotate(-90 177 193)" stroke-dasharray="0.00 546.64" stroke-dashoffset="0.00" />
+<text x="341" y="102" fill="#9ebcff" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0">School</text>
+<text id="School" x="876" y="102" fill="#9ebcff" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="0">0</text>
+<rect x="341" y="111" width="562" height="7" rx="4" fill="#443860" />
+<rect id="bar-School" x="341" y="111" width="0.00" height="7" rx="4" fill="#9ebcff" />
+<circle id="ring-Basic" cx="177" cy="193" r="87" stroke="#c6baff" fill="none" stroke-width="16" transform="rotate(-90 177 193)" stroke-dasharray="116.60 546.64" stroke-dashoffset="-0.00" />
+<text x="341" y="146" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0">Basic</text>
+<text id="Basic" x="876" y="146" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="0">77</text>
+<rect x="341" y="155" width="562" height="7" rx="4" fill="#443860" />
+<rect id="bar-Basic" x="341" y="155" width="123.99" height="7" rx="4" fill="#c6baff" />
+<circle id="ring-Easy" cx="177" cy="193" r="87" stroke="#80d7cf" fill="none" stroke-width="16" transform="rotate(-90 177 193)" stroke-dasharray="210.58 546.64" stroke-dashoffset="-120.60" />
+<text x="341" y="190" fill="#80d7cf" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0">Easy</text>
+<text id="Easy" x="876" y="190" fill="#80d7cf" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="0">137</text>
+<rect x="341" y="199" width="562" height="7" rx="4" fill="#443860" />
+<rect id="bar-Easy" x="341" y="199" width="220.61" height="7" rx="4" fill="#80d7cf" />
+<circle id="ring-Medium" cx="177" cy="193" r="87" stroke="#ffce82" fill="none" stroke-width="16" transform="rotate(-90 177 193)" stroke-dasharray="188.65 546.64" stroke-dashoffset="-335.19" />
+<text x="341" y="234" fill="#ffce82" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0">Medium</text>
+<text id="Medium" x="876" y="234" fill="#ffce82" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="0">123</text>
+<rect x="341" y="243" width="562" height="7" rx="4" fill="#443860" />
+<rect id="bar-Medium" x="341" y="243" width="198.07" height="7" rx="4" fill="#ffce82" />
+<circle id="ring-Hard" cx="177" cy="193" r="87" stroke="#ff94a7" fill="none" stroke-width="16" transform="rotate(-90 177 193)" stroke-dasharray="17.86 546.64" stroke-dashoffset="-527.84" />
+<text x="341" y="278" fill="#ff94a7" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="0">Hard</text>
+<text id="Hard" x="876" y="278" fill="#ff94a7" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="0">12</text>
+<rect x="341" y="287" width="562" height="7" rx="4" fill="#443860" />
+<rect id="bar-Hard" x="341" y="287" width="19.32" height="7" rx="4" fill="#ff94a7" />
+<text id="total" x="177" y="201" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="0">349</text>
+<text x="177" y="232" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">SOLVED</text>
+<rect x="38" y="311" width="884" height="1" rx="0" fill="#52436b" />
+<text x="165" y="348" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="0">Coding score</text>
+<text id="score" x="165" y="387" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="0">948</text>
+<text x="480" y="348" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="0">Problem of the Day streak</text>
+<text id="streak" x="480" y="387" fill="#ffad9d" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="0">0 days</text>
+<text x="795" y="348" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="0">Institute rank</text>
+<text id="rank" x="795" y="387" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="0">#4</text>
+</g></svg>
