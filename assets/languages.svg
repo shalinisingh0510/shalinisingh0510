@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 222" width="960" height="222"><defs><clipPath id="frame"><rect width="960" height="222" rx="22"/></clipPath></defs><g clip-path="url(#frame)"><rect width="960" height="222" fill="#241d41"/>
+<text x="36" y="48" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-1">Primary languages</text>
+<text x="923" y="45" fill="#c6baff" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1">PUBLIC REPOS  /  DEC 2026</text>
+<rect x="36" y="79" width="517" height="27" rx="5" fill="#ffad9d"/>
+<rect x="36" y="141" width="12" height="12" rx="3" fill="#ffad9d"/>
+<text x="57" y="155" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">JavaScript</text>
+<text x="57" y="188" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0">10 repos</text>
+<rect x="558" y="79" width="152" height="27" rx="5" fill="#ac92ed"/>
+<rect x="213" y="141" width="12" height="12" rx="3" fill="#ac92ed"/>
+<text x="234" y="155" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">Python</text>
+<text x="234" y="188" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0">3 repos</text>
+<rect x="715" y="79" width="99" height="27" rx="5" fill="#80d7cf"/>
+<rect x="390" y="141" width="12" height="12" rx="3" fill="#80d7cf"/>
+<text x="411" y="155" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">HTML</text>
+<text x="411" y="188" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0">2 repos</text>
+<rect x="819" y="79" width="47" height="27" rx="5" fill="#ffda93"/>
+<rect x="567" y="141" width="12" height="12" rx="3" fill="#ffda93"/>
+<text x="588" y="155" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">C++</text>
+<text x="588" y="188" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0">1 repo</text>
+<rect x="871" y="79" width="47" height="27" rx="5" fill="#eb91c6"/>
+<rect x="744" y="141" width="12" height="12" rx="3" fill="#eb91c6"/>
+<text x="765" y="155" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">TypeScript</text>
+<text x="765" y="188" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0">1 repo</text>
+</g></svg>

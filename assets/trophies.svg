@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 312" width="960" height="312"><defs><clipPath id="frame"><rect width="960" height="312" rx="22"/></clipPath></defs><g clip-path="url(#frame)"><rect width="960" height="312" fill="#18142f"/>
+<text x="36" y="48" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="33" font-weight="700" letter-spacing="-1">Trophy shelf</text>
+<text x="924" y="45" fill="#c6baff" text-anchor="end" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">31 DEC 2026</text>
+<g transform="translate(100 111)">
+<path fill="#81588c" d="M-25 9L-38 55L-19 47L-8 61L0 14L8 61L19 47L38 55L25 9Z"/>
+<path fill="#ffcf83" d="M0 -41L16 -34L31 -26L38 -9L38 10L28 27L13 37L0 41L-13 37L-28 27L-38 10L-38 -9L-31 -26L-16 -34Z"/>
+<circle r="32" fill="#30203f"/><circle r="28" stroke="#ffcf83" fill="none"/>
+<text x="0" y="7" fill="#ffcf83" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">S</text>
+</g>
+<text x="100" y="210" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="0">Languages</text>
+<text x="100" y="244" fill="#ffcf83" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">12</text>
+<g transform="translate(252 111)">
+<path fill="#81588c" d="M-25 9L-38 55L-19 47L-8 61L0 14L8 61L19 47L38 55L25 9Z"/>
+<path fill="#ffad9d" d="M0 -41L16 -34L31 -26L38 -9L38 10L28 27L13 37L0 41L-13 37L-28 27L-38 10L-38 -9L-31 -26L-16 -34Z"/>
+<circle r="32" fill="#30203f"/><circle r="28" stroke="#ffad9d" fill="none"/>
+<text x="0" y="7" fill="#ffad9d" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">AAA</text>
+</g>
+<text x="252" y="210" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="0">Commits</text>
+<text x="252" y="244" fill="#ffad9d" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">626</text>
+<g transform="translate(404 111)">
+<path fill="#81588c" d="M-25 9L-38 55L-19 47L-8 61L0 14L8 61L19 47L38 55L25 9Z"/>
+<path fill="#c6baff" d="M0 -41L16 -34L31 -26L38 -9L38 10L28 27L13 37L0 41L-13 37L-28 27L-38 10L-38 -9L-31 -26L-16 -34Z"/>
+<circle r="32" fill="#30203f"/><circle r="28" stroke="#c6baff" fill="none"/>
+<text x="0" y="7" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">AA</text>
+</g>
+<text x="404" y="210" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="0">Pull requests</text>
+<text x="404" y="244" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">25</text>
+<g transform="translate(556 111)">
+<path fill="#81588c" d="M-25 9L-38 55L-19 47L-8 61L0 14L8 61L19 47L38 55L25 9Z"/>
+<path fill="#c6baff" d="M0 -41L16 -34L31 -26L38 -9L38 10L28 27L13 37L0 41L-13 37L-28 27L-38 10L-38 -9L-31 -26L-16 -34Z"/>
+<circle r="32" fill="#30203f"/><circle r="28" stroke="#c6baff" fill="none"/>
+<text x="0" y="7" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">AA</text>
+</g>
+<text x="556" y="210" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="0">Issues</text>
+<text x="556" y="244" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">23</text>
+<g transform="translate(708 111)">
+<path fill="#81588c" d="M-25 9L-38 55L-19 47L-8 61L0 14L8 61L19 47L38 55L25 9Z"/>
+<path fill="#c6baff" d="M0 -41L16 -34L31 -26L38 -9L38 10L28 27L13 37L0 41L-13 37L-28 27L-38 10L-38 -9L-31 -26L-16 -34Z"/>
+<circle r="32" fill="#30203f"/><circle r="28" stroke="#c6baff" fill="none"/>
+<text x="0" y="7" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">AA</text>
+</g>
+<text x="708" y="210" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="0">Repositories</text>
+<text x="708" y="244" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">38</text>
+<g transform="translate(860 111)">
+<path fill="#81588c" d="M-25 9L-38 55L-19 47L-8 61L0 14L8 61L19 47L38 55L25 9Z"/>
+<path fill="#f4b597" d="M0 -41L16 -34L31 -26L38 -9L38 10L28 27L13 37L0 41L-13 37L-28 27L-38 10L-38 -9L-31 -26L-16 -34Z"/>
+<circle r="32" fill="#30203f"/><circle r="28" stroke="#f4b597" fill="none"/>
+<text x="0" y="7" fill="#f4b597" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0">C</text>
+</g>
+<text x="860" y="210" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="0">Followers</text>
+<text x="860" y="244" fill="#f4b597" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">4</text>
+<rect x="36" y="262" width="888" height="1" rx="0" fill="#493c6a"/>
+<text x="36" y="293" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0">GitHub Profile Trophy</text>
+<text x="924" y="293" fill="#fff5de" text-anchor="end" font-family="Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0">Stars received   0     ·     Reviews   0</text>
+</g></svg>

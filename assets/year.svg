@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 345" width="960" height="345"><defs><clipPath id="frame"><rect width="960" height="345" rx="22"/></clipPath></defs><g clip-path="url(#frame)"><rect width="960" height="345" fill="#18142f"/>
+<text x="36" y="53" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-1">GitHub in 2026</text>
+<text x="923" y="50" fill="#c6baff" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">JAN — DEC  /  UTC</text>
+<rect x="48" y="207" width="52" height="9" rx="5" fill="#9281dd"/>
+<text x="74" y="196" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">17</text>
+<text x="74" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Jan</text>
+<rect x="122" y="209" width="52" height="7" rx="5" fill="#9281dd"/>
+<text x="148" y="198" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">14</text>
+<text x="148" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Feb</text>
+<rect x="196" y="208" width="52" height="8" rx="5" fill="#9281dd"/>
+<text x="222" y="197" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">16</text>
+<text x="222" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Mar</text>
+<rect x="270" y="128" width="52" height="88" rx="5" fill="#9281dd"/>
+<text x="296" y="117" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">168</text>
+<text x="296" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Apr</text>
+<rect x="344" y="171" width="52" height="45" rx="5" fill="#9281dd"/>
+<text x="370" y="160" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">87</text>
+<text x="370" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">May</text>
+<rect x="418" y="214" width="52" height="2" rx="5" fill="#9281dd"/>
+<text x="444" y="203" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">3</text>
+<text x="444" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Jun</text>
+<rect x="492" y="176" width="52" height="40" rx="5" fill="#9281dd"/>
+<text x="518" y="165" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">76</text>
+<text x="518" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Jul</text>
+<rect x="566" y="100" width="52" height="116" rx="5" fill="#ffad9d"/>
+<text x="592" y="89" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">222</text>
+<text x="592" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Aug</text>
+<rect x="640" y="210" width="52" height="6" rx="5" fill="#9281dd"/>
+<text x="666" y="199" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">12</text>
+<text x="666" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Sep</text>
+<rect x="714" y="188" width="52" height="28" rx="5" fill="#9281dd"/>
+<text x="740" y="177" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">53</text>
+<text x="740" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Oct</text>
+<rect x="788" y="216" width="52" height="0" rx="5" fill="#9281dd"/>
+<text x="814" y="205" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">0</text>
+<text x="814" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Nov</text>
+<rect x="862" y="206" width="52" height="10" rx="5" fill="#9281dd"/>
+<text x="888" y="195" fill="#fff5de" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0">19</text>
+<text x="888" y="243" fill="#c6baff" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0">Dec</text>
+<rect x="38" y="264" width="884" height="1" rx="0" fill="#493c6a"/>
+<text x="38" y="314" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="0">687 contributions</text>
+<text x="462" y="314" fill="#ffad9d" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">72 active days</text>
+<text x="922" y="314" fill="#c6baff" text-anchor="end" font-family="Arial, sans-serif" font-size="21" font-weight="400" letter-spacing="0">Monthly activity</text>
+</g></svg>

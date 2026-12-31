@@ -1,52 +1,47 @@
-# Shalini Kumari
+[![Shalini Kumari · Backend engineer building APIs for AI applications. Currently building Sakhi AI.](assets/dusk.svg)](https://shalinikumari.in)
 
-![Shalini Kumari, backend engineering and AI applications. Current build: Sakhi AI. Next.js connects to a FastAPI streaming API with PostgreSQL and Redis.](assets/engineering-portfolio.svg)
+<p align="center">
+  <a href="https://shalinikumari.in"><b>Portfolio</b></a>　 · 　<a href="https://www.linkedin.com/in/shalini-kumari-61190830a/"><b>LinkedIn</b></a>　 · 　<a href="https://leetcode.com/shalu_codeThrust/"><b>LeetCode</b></a>　 · 　<a href="mailto:shalinishareyasingh@gmail.com"><b>Email</b></a>
+</p>
 
-[**Sakhi AI backend ↗**](https://github.com/shalinisingh0510/Sakhi-AI-BACKEND-) · [Frontend ↗](https://github.com/shalinisingh0510/Sakhi-AI-frontend) · [Portfolio ↗](https://shalinikumari.in) · [LinkedIn ↗](https://www.linkedin.com/in/shalini-kumari-61190830a/)
+[![Sakhi AI · Multilingual health education for girls and women. Retrieval with embeddings, streaming with FastAPI and SSE, storage and caching with PostgreSQL and Redis.](assets/sakhi.svg)](https://github.com/shalinisingh0510/Sakhi-AI-BACKEND-)
 
-## Building now
+### Inside Sakhi AI
 
-### Sakhi AI
+I’m building a multilingual chat and learning app for girls and women. One question I work on is **how to tell whether the AI found the right source before it wrote an answer**.
 
-A multilingual health education app for girls and women. My work spans the learning and chat experience, from a Next.js frontend to a FastAPI service that streams AI responses over server-sent events.
+- **Retrieval** · I use embeddings to find relevant passages and evaluate the results against a set of sample questions. [Retrieval code](https://github.com/shalinisingh0510/Sakhi-AI-BACKEND-/blob/main/app/services/rag/retrieval.py) · [Evaluation script](https://github.com/shalinisingh0510/Sakhi-AI-BACKEND-/blob/main/scripts/evals/run_retrieval_eval.py)
+- **Streaming** · A Python API sends the answer in chunks over server-sent events so the Next.js client can display it as it arrives. [API](https://github.com/shalinisingh0510/Sakhi-AI-BACKEND-) · [TypeScript frontend](https://github.com/shalinisingh0510/Sakhi-AI-frontend)
+- **Data and testing** · I use SQLAlchemy and Alembic to manage learning data in PostgreSQL, Redis for caching, and pytest to check the retrieval pipeline. [Pipeline tests](https://github.com/shalinisingh0510/Sakhi-AI-BACKEND-/blob/main/tests/test_rag_pipeline.py)
 
-> **Engineering focus** · Streaming chat, database-backed learning content, and session handling.
+### Elsewhere in my repositories
 
-### Your Adviser
+**[Your Adviser ↗](https://your-adviser-ow9p.vercel.app/)**　 `Node.js` `Express` `MongoDB`  
+I built the authentication and career recommendation APIs for an AI career guidance app. [Source](https://github.com/shalinisingh0510/YOUR-ADVISER)
 
-An AI-powered career guidance platform with personalized recommendations and authentication. The backend uses Node.js, Express, and MongoDB and runs on Render.
+**[Algorithms and data structures ↗](https://github.com/shalinisingh0510/DSA_Learning_And_Practice)**　 `C++` `Java`  
+I practice problem solving on [LeetCode](https://leetcode.com/shalu_codeThrust/) and [GeeksforGeeks](https://auth.geeksforgeeks.org/user/shalinishaybzz/profile). I’m also learning system design and cloud deployment with Docker and AWS.
 
-[Live app ↗](https://your-adviser-ow9p.vercel.app/) · [Source ↗](https://github.com/shalinisingh0510/YOUR-ADVISER)
+[![2026 snapshot · 687 contributions across 72 active days. August was the busiest month with 222 contributions.](assets/year.svg)](https://github.com/shalinisingh0510?tab=overview&from=2026-01-01&to=2026-12-31)
 
-## Engineering practice
+[![Primary languages of public non-fork repositories with a detected language in December 2026. JavaScript 10, Python 3, HTML 2, C++ 1, TypeScript 1.](assets/languages.svg)](https://github.com/shalinisingh0510?tab=repositories)
 
-<dl>
-  <dt><strong>APIs and application architecture</strong></dt>
-  <dd>Python and FastAPI for streaming chat. JavaScript, Node.js, and Express for web APIs and authentication.</dd>
-  <dt><strong>Data and deployment</strong></dt>
-  <dd>PostgreSQL, SQLAlchemy, Redis, MongoDB, Docker, and Git. Currently learning AWS and cloud deployment.</dd>
-  <dt><strong>Frontend integration</strong></dt>
-  <dd>Next.js, React, HTML, and CSS for the interfaces that consume those APIs.</dd>
-  <dt><strong>Problem solving</strong></dt>
-  <dd>C++ and Java for data structures and algorithms. <a href="https://github.com/shalinisingh0510/DSA_Learning_And_Practice">Practice repository</a> · <a href="https://leetcode.com/shalu_codeThrust/">LeetCode</a></dd>
-</dl>
-
-## Contribution history
-
-[![Recent GitHub contributions, shown as an area chart](https://github-readme-activity-graph.vercel.app/graph?username=shalinisingh0510&bg_color=101827&color=fff1e1&line=8da9e0&point=ffab91&area=true&area_color=455671&hide_border=true&hide_title=true&radius=16)](https://github.com/shalinisingh0510?tab=overview)
-
-<a href="https://github.com/shalinisingh0510?tab=repositories"><img width="54%" align="middle" alt="GitHub totals, including stars received" src="https://github-readme-stats-alpha-roan-80.vercel.app/api?username=shalinisingh0510&amp;show_icons=true&amp;hide_border=true&amp;bg_color=101827&amp;title_color=ffab91&amp;text_color=fff1e1&amp;icon_color=8da9e0&amp;border_radius=14"></a>
-<a href="https://github.com/shalinisingh0510?tab=repositories"><img width="43%" align="middle" alt="Languages used in public repositories" src="https://github-readme-stats-alpha-roan-80.vercel.app/api/top-langs/?username=shalinisingh0510&amp;layout=compact&amp;hide_border=true&amp;bg_color=101827&amp;title_color=ffab91&amp;text_color=fff1e1&amp;border_radius=14"></a>
-
-## Stars and trophies
+[![GitHub Profile Trophy ranks on December 31, 2026. Languages S, commits AAA, pull requests AA, issues AA, repositories AA, followers C.](assets/trophies.svg)](https://github.com/shalinisingh0510?tab=achievements)
 
 [![Sakhi AI backend stars](https://img.shields.io/github/stars/shalinisingh0510/Sakhi-AI-BACKEND-?style=flat-square&label=Sakhi%20AI%20API&labelColor=101827&color=ffab91)](https://github.com/shalinisingh0510/Sakhi-AI-BACKEND-/stargazers)
 [![Sakhi AI frontend stars](https://img.shields.io/github/stars/shalinisingh0510/Sakhi-AI-frontend?style=flat-square&label=Sakhi%20AI%20Web&labelColor=101827&color=8da9e0)](https://github.com/shalinisingh0510/Sakhi-AI-frontend/stargazers)
 [![Your Adviser stars](https://img.shields.io/github/stars/shalinisingh0510/YOUR-ADVISER?style=flat-square&label=Your%20Adviser&labelColor=101827&color=f4e9dc)](https://github.com/shalinisingh0510/YOUR-ADVISER/stargazers)
 
+[Saved stars](https://github.com/shalinisingh0510?tab=stars) · [GitHub achievements](https://github.com/shalinisingh0510?tab=achievements)
+
+<details>
+<summary><b>Live activity and full trophy collection</b></summary>
+
+[![Recent GitHub contributions, shown as an area chart](https://github-readme-activity-graph.vercel.app/graph?username=shalinisingh0510&bg_color=18142f&color=fff1e1&line=c6baff&point=ffab91&area=true&area_color=614466&hide_border=true&hide_title=true&radius=16)](https://github.com/shalinisingh0510?tab=overview)
+
 [![GitHub profile trophy collection](https://github-profile-trophy.screw-hand.vercel.app/?username=shalinisingh0510&theme=onedark&no-frame=true&column=4&margin-w=8&margin-h=8)](https://github.com/shalinisingh0510?tab=achievements)
 
-[GitHub achievements ↗](https://github.com/shalinisingh0510?tab=achievements) · [My starred repositories ↗](https://github.com/shalinisingh0510?tab=stars)
+</details>
 
 <details>
 <summary>Contribution animation and LeetCode stats</summary>
@@ -56,7 +51,3 @@ An AI-powered career guidance platform with personalized recommendations and aut
 [![LeetCode problem-solving and contest stats](https://leetcard.jacoblin.cool/shalu_codeThrust?theme=dark&font=Baloo&ext=contest)](https://leetcode.com/shalu_codeThrust/)
 
 </details>
-
----
-
-[Portfolio](https://shalinikumari.in) · [LinkedIn](https://www.linkedin.com/in/shalini-kumari-61190830a/) · [GeeksforGeeks](https://auth.geeksforgeeks.org/user/shalinishaybzz/profile) · [Email](mailto:shalinishareyasingh@gmail.com)

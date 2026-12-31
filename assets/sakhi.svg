@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 324" width="960" height="324"><defs><clipPath id="frame"><rect width="960" height="324" rx="22"/></clipPath></defs><g clip-path="url(#frame)"><rect width="960" height="324" fill="#281c40"/>
+<g transform="translate(790 137)">
+<path transform="rotate(-70)" d="M0 0 Q-48 -49 0 -112 Q48 -49 0 0" fill="#905389" stroke="#281c40" stroke-width="3"/>
+<path transform="rotate(70)" d="M0 0 Q-48 -49 0 -112 Q48 -49 0 0" fill="#905389" stroke="#281c40" stroke-width="3"/>
+<path transform="rotate(-48)" d="M0 0 Q-48 -49 0 -112 Q48 -49 0 0" fill="#d37696" stroke="#281c40" stroke-width="3"/>
+<path transform="rotate(48)" d="M0 0 Q-48 -49 0 -112 Q48 -49 0 0" fill="#d37696" stroke="#281c40" stroke-width="3"/>
+<path transform="rotate(-26)" d="M0 0 Q-48 -49 0 -112 Q48 -49 0 0" fill="#f8a28e" stroke="#281c40" stroke-width="3"/>
+<path transform="rotate(26)" d="M0 0 Q-48 -49 0 -112 Q48 -49 0 0" fill="#f8a28e" stroke="#281c40" stroke-width="3"/>
+<path transform="rotate(-4)" d="M0 0 Q-48 -49 0 -112 Q48 -49 0 0" fill="#ffd7aa" stroke="#281c40" stroke-width="3"/>
+<path transform="rotate(4)" d="M0 0 Q-48 -49 0 -112 Q48 -49 0 0" fill="#ffd7aa" stroke="#281c40" stroke-width="3"/>
+</g>
+<rect x="710" y="155" width="160" height="3" rx="2" fill="#c77ca1"/>
+<rect x="738" y="165" width="104" height="3" rx="2" fill="#c77ca1"/>
+<rect x="770" y="175" width="40" height="3" rx="2" fill="#c77ca1"/>
+<path fill="#fff5de" d="M678 58q0 7 7 7q-7 0 -7 7q0 -7 -7 -7q7 0 7 -7"/>
+<path fill="#fff5de" d="M897 39q0 11 11 11q-11 0 -11 11q0 -11 -11 -11q11 0 11 -11"/>
+<path fill="#fff5de" d="M873 166q0 5 5 5q-5 0 -5 5q0 -5 -5 -5q5 0 5 -5"/>
+<text x="38" y="62" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1">Sakhi AI</text>
+<text x="39" y="103" fill="#ffad9d" text-anchor="start" font-family="Arial, sans-serif" font-size="24" font-weight="400" letter-spacing="0">Multilingual health education for girls and women</text>
+<text x="39" y="150" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="400" letter-spacing="0">The chat service searches a knowledge base, then</text>
+<text x="39" y="182" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="23" font-weight="400" letter-spacing="0">streams the answer as it’s generated.</text>
+<rect x="39" y="211" width="882" height="1" rx="0" fill="#614466"/>
+<text x="39" y="253" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">AI RETRIEVAL</text>
+<text x="39" y="293" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">RAG · Embeddings</text>
+<text x="343" y="253" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">STREAMING API</text>
+<text x="343" y="293" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">FastAPI · SSE</text>
+<text x="624" y="253" fill="#c6baff" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">DATA &amp; CACHE</text>
+<text x="624" y="293" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0">PostgreSQL · Redis</text>
+</g></svg>
