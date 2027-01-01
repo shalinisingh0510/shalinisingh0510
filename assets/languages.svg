@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 222" width="960" height="222"><defs><clipPath id="frame"><rect width="960" height="222" rx="22" /></clipPath></defs><g clip-path="url(#frame)"><rect width="960" height="222" fill="#241d41" />
 <text x="36" y="48" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-1">Primary languages</text>
-<text x="923" y="45" fill="#c6baff" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1">PUBLIC REPOS  /  DEC 2026</text>
+<text x="923" y="45" fill="#c6baff" text-anchor="end" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1">PUBLIC REPOS  /  JAN 2027</text>
 <rect x="36" y="79" width="488" height="27" rx="5" fill="#ffad9d" display="inline" />
 <rect x="36" y="141" width="12" height="12" rx="3" fill="#ffad9d" display="inline" />
 <text x="57" y="155" fill="#fff5de" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0" display="inline">JavaScript</text>
